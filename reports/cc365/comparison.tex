@@ -1,0 +1,17 @@
+\begin{center}\footnotesize
+\begin{tabular}{llrrrrrrl}\toprule
+ & & \multicolumn{3}{c}{pi} & \multicolumn{3}{c}{pi-already-tried} & \\
+Model & Task & Right & Input & Sec. & Right & Input & Sec. & Input diff.\ [95\% CI] \\\midrule
+deepseek-v4.1-flash-1017 & bloom-memory-auditor & 34/34 & 18,003 & 9.0 & 33/33 & 19,495 & 9.0 & +1,503 [+323, +2,624] \\
+deepseek-v4.1-flash-1017 & browsing-retry-auditor & 29/30 & 15,430 & 8.6 & 30/30 & 18,399 & 9.8 & +2,969 [+809, +5,579] \\
+deepseek-v4.1-flash-1017 & dead-end-escape-route & 30/30 & 65,033 & 22.5 & 30/30 & 73,651 & 24.8 & +8,618 [-862, +19,365] \\
+deepseek-v4.1-flash-1017 & navigation-trap-mapper & 30/30 & 15,269 & 7.8 & 30/30 & 15,625 & 7.9 & +355 [-652, +1,295] \\
+deepseek-v4.1-flash-1017 & simhash-state-dedup & 30/30 & 18,189 & 7.8 & 30/30 & 18,559 & 8.1 & +371 [-2,753, +3,180] \\
+deepseek-v4.1-flash-1017 & All tasks & 153/154 & 26,167 & 11.1 & 153/153 & 28,957 & 11.9 & +2,763 [+681, +5,297] \\
+gpt-oss-120b & bloom-memory-auditor & 9/33 & 19,639 & 40.3 & 12/37 & 19,329 & 29.4 & +453 [-3,272, +3,604] \\
+gpt-oss-120b & browsing-retry-auditor & 10/30 & 7,881 & 42.5 & 18/30 & 14,471 & 34.7 & +6,590 [+4,217, +9,399] \\
+gpt-oss-120b & dead-end-escape-route & 18/30 & 38,800 & 47.5 & 16/30 & 19,397 & 29.0 & -19,402 [-34,323, -5,463] \\
+gpt-oss-120b & navigation-trap-mapper & 27/30 & 22,274 & 34.8 & 26/30 & 12,694 & 27.1 & -9,581 [-27,152, +23] \\
+gpt-oss-120b & simhash-state-dedup & 27/30 & 10,593 & 27.1 & 28/30 & 14,099 & 28.9 & +3,506 [-108, +7,229] \\
+gpt-oss-120b & All tasks & 91/153 & 19,834 & 38.5 & 100/157 & 16,146 & 29.8 & -3,687 [-9,327, +887] \\
+\bottomrule\end{tabular}\end{center}
