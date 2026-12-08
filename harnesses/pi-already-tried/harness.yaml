@@ -1,0 +1,7 @@
+base: pi
+system_prompt: >-
+  Run shell commands with the run tool instead of bash. It keeps a Bloom-filter memory of the commands already run
+  while the workspace was unchanged, and answers such a repeat with a short note instead of running it again, since
+  its output is already in this conversation. Pass force true only when you need the command run again anyway.
+mcp_servers:
+  memory: {command: python3, args: [./already_tried_server.py]}
